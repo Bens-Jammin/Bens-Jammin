@@ -1,21 +1,18 @@
-<h1 align="center">Hi 👋, I'm Ben</h1>
-<h3 align="center">I'm a second year computer science student studying at the University of Ottawa</h3>
+### Bens-Jammin (Ben Miller)
 
+I'm a fourth year honours computer science student at the University of Ottawa. Currently, I'm building [a searchable file indexer](https://github.com/Bens-Jammin/fss).
+I'm currently interested in algorithm analysis & computational complexity, distributed computing, and optimization problems.
 
-- 🔭 I’m currently working on an [Personal finance tracking application](https://github.com/Bens-Jammin/ExpenseTracker)
+#### Projects
 
-- 🌱 I’m currently learning **Algorithm designs**
+- **[Fast System Search (FSS)](https://github.com/Bens-Jammin/fss)** — A filesystem indexer to replace Window's File Explorer search (`C++`, `sqlite`) 
+- **HomeLab** — An experimental lab to practice Linux skills and other aspects of software engineering (deployments, troubleshooting, networking) (`Docker`, `Linux`)
+- **[Sequel](https://github.com/Bens-Jammin/sequel)** — relational database inspired by Postgres (`Rust`)
 
-- 📫 How to reach me **benemiller@gmail.com**
+#### Stack
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/ben miller" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ben miller" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/benjammin" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="benjammin" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/benemiller994" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="benemiller994" height="30" width="40" /></a>
-</p>
+- **Languages:** C++, Rust, Python, Java, Bash, SQL
+- **Infrastructure & Tools:** Linux, Docker, Git, Caddy, SQLite, Ansible, OpenTofu, vCentre
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
-
-
+[LinkedIn](https://www.linkedin.com/in/ben-miller-0a6552250/)
